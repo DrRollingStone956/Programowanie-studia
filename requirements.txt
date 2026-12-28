@@ -1,3 +1,0 @@
-fastapi
-pika
-SQLAlchemy>=2.0,<3.0
